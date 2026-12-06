@@ -64,6 +64,7 @@
     $('list').replaceChildren(box)
   }
   async function load() {
+    $('name').textContent = '업로드 일정'; document.title = '업로드 일정 · 블루 폴더'
     const token = decodeURIComponent(location.hash.slice(1))
     if (!/^[A-Za-z0-9_-]{32,64}$/.test(token)) return msg('링크가 맞지 않아요. 받은 링크를 끝까지 그대로 열어 주세요.')
     $('sub').textContent = '불러오는 중…'; $('list').replaceChildren()
